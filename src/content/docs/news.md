@@ -4,6 +4,10 @@ description: What changed in Cobalt Pear, newest first.
 ---
 
 <!-- newest first -->
+## 2026-12-13
+
+- Plus features now live in the app itself: app updates reach Plus right away, and the Plus file you already have keeps working — no new download.
+
 ## 2026-11-09
 
 - Qwen Image 2 Universal: paste any Qwen Image 2 or 2.1 model link from Civitai (Models → ＋ Your own worker) and run it on your own RunPod worker.
