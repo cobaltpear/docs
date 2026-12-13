@@ -14,12 +14,19 @@ This can take a while, so it suits a big set you don't need right away.
 - `×3` at the end of a line makes 3 of that prompt. A line without it makes the number in the **×1** box.
 - With a **Seed**, each picture of a line counts up from it: 100, 101, 102 …
 - Every chosen model makes each one.
+- Up to 100 of one line (`×100`).
+- With a **picture**, every line uses that same picture.
 
 ```
 a woman reading in a cafe
 an old fisherman on the pier ×10
 a red bicycle in an alley ×2
 ```
+
+## Before you send
+- **You can't stop it from Cobalt Pear.** Once sent, the whole set is made and charged. Check the lines and the numbers first.
+- **RunPod bills bulk requests at its own batch rate.** See [RunPod batch jobs](https://docs.runpod.io/serverless/batch-jobs).
+- **RunPod runs a set within about 24 hours** (RunPod aims for that, without a promise). If many of them fail (10, or 2% of the set), RunPod stops the rest.
 
 ## Closing the page
 - **Once they show «Bulk request»**, they are on RunPod. You can close the page or the browser. RunPod keeps making them.
