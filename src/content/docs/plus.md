@@ -3,8 +3,8 @@ title: Plus
 description: What Plus adds to Cobalt Pear, what it costs, and how to add it.
 ---
 
-Cobalt Pear is free to use: every model in the list, one worker of your own, Fine-tune, Bulk requests and workers on Modal.
-**Plus** is for when you want more workers of your own. It is a file you add to the same page, not a different app.
+Cobalt Pear is free to use — everything but more than one worker of your own.
+**Plus** is for when you want more. It is a file you add to the same page, not a different app.
 
 ## What it adds
 **Any number of your own workers**, added until the month in its name — Plus 2027.12 lets you add them through December 2027. Models from the list never count.
