@@ -3,7 +3,7 @@ title: Bulk requests
 description: Send many prompts at once — RunPod makes them when it has room, and they come in even if you close the page.
 ---
 
-With **Bulk requests** ([Plus](/docs/plus/)), you send many prompts at once. RunPod gets them all as one batch and makes them when it has room.
+With **Bulk requests**, you send many prompts at once. RunPod gets them all as one batch and makes them when it has room.
 This can take a while, so it suits a big set you don't need right away.
 
 ## Turn it on
