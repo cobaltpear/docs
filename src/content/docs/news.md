@@ -4,6 +4,10 @@ description: What changed in Cobalt Pear, newest first.
 ---
 
 <!-- newest first -->
+## 2026-12-19
+
+- FLUX.2 Klein 9B Universal: paste any FLUX.2 Klein 9B model link from Civitai (Models → ＋ Your own worker) and run it on your own RunPod worker.
+
 ## 2026-12-15
 
 - Fine-tune, Bulk requests and workers on Modal are now free for everyone. Plus is about one thing: adding as many workers of your own as you like, until the month in its name.
