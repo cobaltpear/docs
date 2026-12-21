@@ -4,6 +4,10 @@ description: What changed in Cobalt Pear, newest first.
 ---
 
 <!-- newest first -->
+## 2026-12-21
+
+- Fine-tune: with the beta scheduler, its two values (alpha and beta) can be set too.
+
 ## 2026-12-19
 
 - FLUX.2 Klein 9B Universal: paste any FLUX.2 Klein 9B model link from Civitai (Models → ＋ Your own worker) and run it on your own RunPod worker.
