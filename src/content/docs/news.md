@@ -6,6 +6,7 @@ description: What changed in Cobalt Pear, newest first.
 <!-- newest first -->
 ## 2026-12-21
 
+- Sparse attention turns on by itself when the creator recommends it in the model's description too, or names VSA / SLA
 - Fine-tune: with the beta scheduler, its two values (alpha and beta) can be set too.
 
 ## 2026-12-19
