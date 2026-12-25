@@ -4,6 +4,10 @@ description: What changed in Cobalt Pear, newest first.
 ---
 
 <!-- newest first -->
+## 2026-12-25
+
+- Anima Turbo models work too: paste the link as for any Anima model.
+
 ## 2026-12-21
 
 - Sparse attention turns on by itself when the creator recommends it in the model's description too, or names VSA / SLA
