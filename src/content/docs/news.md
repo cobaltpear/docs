@@ -4,6 +4,10 @@ description: What changed in Cobalt Pear, newest first.
 ---
 
 <!-- newest first -->
+## 2026-12-26
+
+- A Krea 2 Turbo link now makes a Krea 2 worker — it takes both, with 10 steps and CFG 1 for Turbo. Krea 2 Turbo workers you already have keep running.
+
 ## 2026-12-25
 
 - Anima Turbo models work too: paste the link as for any Anima model.
