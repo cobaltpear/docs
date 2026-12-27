@@ -37,7 +37,7 @@ Or paste a link under **Or paste a link**:
   Copy it from the address bar on the model's page. Click a version there first to get the `?modelVersionId=…` part; without it you get the newest version.
   The settings come from Civitai, and you get a ready worker to copy.
 - **A Hugging Face model link** — an SDXL, FLUX.1 or Z-Image model, such as one from the list you want LoRAs on. It runs on your own copy of the *Universal* worker for its family.
-  It needs a **single-file checkpoint** on Hugging Face; models stored only as diffusers folders can't go on a worker copy — use **Add** for those.
+  It needs a **single-file checkpoint** on Hugging Face; models stored only as diffusers folders can't go on your copy of a worker — use **Add** for those.
 - **A worker repo URL** — a worker with a `pack.json`.
 
 Or choose a pack or ComfyUI workflow `.json` file.

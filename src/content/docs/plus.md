@@ -19,7 +19,7 @@ After that month, every model you added keeps working. Only adding more stops at
 2. In Cobalt Pear, go to **Settings** → **Plugins** → **Add a plugin file…** and pick that file.
 3. Plus shows in the list with the month you can add models until.
 
-Take the Plus file only from **cobaltpear.gumroad.com** or **cobaltpear.github.io**. Cobalt Pear takes only a file we signed. A file from anywhere else may leak your RunPod key.
+Take the Plus file only from **cobaltpear.gumroad.com** or **cobaltpear.github.io**. Cobalt Pear takes only a file we signed. A file from anywhere else may leak your RunPod API key.
 
 ## Renew
 When the month has passed, **Settings** → **Plugins** says Plus has ended and shows **Renew**. Buy the newer Plus, download its file and add it the same way. It replaces the old one.

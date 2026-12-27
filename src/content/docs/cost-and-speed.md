@@ -13,7 +13,7 @@ Your RunPod **Billing** page shows what you really paid.
 
 ## Waiting for the first picture
 
-- **After a build**, the very first picture waits while the worker fetches its image and starts. This is the longest wait.
+- **After a build**, the very first picture waits while the worker fetches its container image and starts. This is the longest wait.
 - **After the worker has been off**, the next picture waits for it to start again — usually much shorter. **FlashBoot** on makes it shorter still.
 - **Pictures right after each other** skip that and come back fastest.
 

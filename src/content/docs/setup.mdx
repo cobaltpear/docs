@@ -66,7 +66,7 @@ The «endpoint» is your generator on RunPod.
 
 4. Click **Deploy** at the bottom.
 
-RunPod may warn «runpod.serverless.start() handler not found in your repo». You can ignore it — the worker starts its handler from the image it builds on.
+RunPod may warn «runpod.serverless.start() handler not found in your repo». You can ignore it — the worker starts its handler from the container image it builds on.
 
 ## Wait for the build
 
@@ -97,7 +97,7 @@ Next: [add a LoRA](../loras/), or [pick another model](../models/).
 
 | | |
 |---|---|
-| «Wrong RunPod key» | Check the key, and that it has All access. |
+| «Wrong RunPod API key» | Check the key, and that it has All access. |
 | Waits a long time | Normal for the first picture, and after a long break. If it never starts, check the endpoint's page on RunPod. |
 | To stop paying entirely | Set Max workers to 0, or delete the endpoint. Idle endpoints with 0 active workers cost nothing. |
 | Anything else | [Ask in Discussions](https://github.com/cobaltpear/cobaltpear.github.io/discussions). |
