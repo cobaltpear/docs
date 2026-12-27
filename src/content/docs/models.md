@@ -1,37 +1,37 @@
 ---
 title: Choosing a model
-description: Add a model from the list, or bring your own worker — a Civitai or Hugging Face link, or a worker repo.
+description: Add a model from RunPod's list, or pick a popular Civitai model — or paste a Civitai or Hugging Face link, or a worker repo.
 ---
 
-Open **Models**. There are two ways to get a model, under **Add a model**.
+Open **Models**. There are two tabs under **Add a model**: **RunPod** and **Civitai**.
 
-| | Add | Your own worker |
+| | RunPod | Civitai |
 |---|---|---|
 | What runs it | RunPod's own worker | your copy of a Cobalt Pear worker, or any worker you made |
 | LoRAs | no | yes (Cobalt Pear workers) |
 | Setup | fewest steps | copy the worker on GitHub, then make the endpoint |
 | Works for | every model in the list | Civitai and Hugging Face links, worker repos, pack or workflow files |
 
-**In short:** just want pictures → **Add**. Want LoRAs, or the model is on Civitai → paste its link under **Your own worker** (the last tab, **＋ Your own worker**).
+**In short:** just want pictures → **RunPod** → **Add**. Want LoRAs, or a Civitai model → the **Civitai** tab.
 
-## The list
+## RunPod
 
 - The list is RunPod's own: Hugging Face models, most downloaded first, kept if RunPod's worker can run them. New models come in and dropped ones go by themselves; models you already added stay.
-- Tabs sort them by kind — text to picture, picture to picture, video and so on.
+- The small row under the **RunPod** tab sorts them by kind — text to picture, picture to picture, video and so on.
 - Each model's note says how big a GPU it needs.
 - **NSFW** means the model is marked not-for-all-audiences on Hugging Face.
 - **Gated** means you must accept the model's terms on Hugging Face first, and the worker needs your Hugging Face token.
 - If Hugging Face can't be reached, the fixed Cobalt Pear list shows instead.
 
-## Add
-
 Press **Add**, do the RunPod steps the app shows, then paste the endpoint ID.
 
 Models added this way take a prompt, size and seed. They show **No LoRA on this worker**.
 
-## Your own worker
+## Civitai
 
-Paste into **Your own worker**:
+**Popular on Civitai** lists this month's most downloaded checkpoints our workers take (adult models left out). Press **Add** next to one — it's the same as pasting its link. Tried one and it didn't work? Tell us with the link under the list.
+
+Or paste a link under **Or paste a link**:
 
 - **A Civitai model link** — an SDXL, Pony, Illustrious, NoobAI, FLUX.1, Chroma, Z-Image or SD 1.5 checkpoint, or a MiniMax H3 model (video with sound from your picture).
   Copy it from the address bar on the model's page. Click a version there first to get the `?modelVersionId=…` part; without it you get the newest version.
