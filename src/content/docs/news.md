@@ -6,6 +6,7 @@ description: What changed in Cobalt Pear, newest first.
 <!-- newest first -->
 ## 2026-12-27
 
+- Models that mix base models across versions now show up under the base Cobalt Pear takes.
 - The popular page opens with every tab closed, each showing what it holds, so you see all base models at once.
 - The popular page now says how its list is made: models with a new version in the last 30 days, most downloaded first.
 - The popular page has the app's menu on top, and says «last 30 days» where it said «this month».
