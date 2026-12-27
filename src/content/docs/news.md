@@ -6,6 +6,7 @@ description: What changed in Cobalt Pear, newest first.
 <!-- newest first -->
 ## 2026-12-27
 
+- The popular page has the app's menu on top, and says «last 30 days» where it said «this month».
 - Clearer words across the app: one word for one thing, plain sentences, and checks for accessibility (WCAG 2.2 AA) and a steady screen while it loads. The popular list now includes Early Access models too.
 - The Popular on Civitai page shows more: every model of this month's list that can be downloaded, with LoRAs (LoCon and DoRA included) in one list, and a tab for every base model the app takes.
 - Models has two tabs now: RunPod and Civitai. The Civitai tab lists this month's popular Civitai checkpoints — press Add. The full list, with LoRAs, embeddings and VAEs by base model: [Popular on Civitai](https://cobaltpear.github.io/popular.html).
