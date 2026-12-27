@@ -29,7 +29,7 @@ Models added this way take a prompt, size and seed. They show **No LoRA on this 
 
 ## Civitai
 
-**Popular on Civitai** lists this month's most downloaded checkpoints our workers take (adult models left out). Press **Add** next to one — it's the same as pasting its link. Tried one and it didn't work? Tell us with the link under the list.
+**Popular on Civitai** lists checkpoints our workers take that had a new version in the last 30 days, most downloaded first (adult models left out). Press **Add** next to one — it's the same as pasting its link. Tried one and it didn't work? Tell us with the link under the list.
 
 Or paste a link under **Or paste a link**:
 
