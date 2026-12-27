@@ -6,6 +6,7 @@ description: What changed in Cobalt Pear, newest first.
 <!-- newest first -->
 ## 2026-12-27
 
+- Pages now carry a Content-Security-Policy: only Cobalt Pear's own scripts run. Base model tabs on the popular page fill up to 30.
 - The popular page's All tab now shows 100 checkpoints and 100 LoRAs.
 - Models that mix base models across versions now show up under the base Cobalt Pear takes.
 - The popular page opens with every tab closed, each showing what it holds, so you see all base models at once.
