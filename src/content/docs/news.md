@@ -6,6 +6,7 @@ description: What changed in Cobalt Pear, newest first.
 <!-- newest first -->
 ## 2026-12-27
 
+- The Popular on Civitai page shows more: every model of this month's list that can be downloaded, with LoRAs (LoCon and DoRA included) in one list, and a tab for every base model the app takes.
 - Models has two tabs now: RunPod and Civitai. The Civitai tab lists this month's popular Civitai checkpoints — press Add. The full list, with LoRAs, embeddings and VAEs by base model: [Popular on Civitai](https://cobaltpear.github.io/popular.html).
 - Embeddings (Textual Inversion) and VAEs from Civitai links, Hires fix, and an optional Face fix for SDXL-family workers (update your worker to use them).
 
