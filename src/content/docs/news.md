@@ -6,6 +6,7 @@ description: What changed in Cobalt Pear, newest first.
 <!-- newest first -->
 ## 2026-12-27
 
+- The popular page's All tab now shows 100 checkpoints and 100 LoRAs.
 - Models that mix base models across versions now show up under the base Cobalt Pear takes.
 - The popular page opens with every tab closed, each showing what it holds, so you see all base models at once.
 - The popular page now says how its list is made: models with a new version in the last 30 days, most downloaded first.
