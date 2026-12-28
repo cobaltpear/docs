@@ -4,6 +4,10 @@ description: What changed in Cobalt Pear, newest first.
 ---
 
 <!-- newest first -->
+## 2026-12-28
+
+- Plugins run without eval, so the page's security policy is stricter.
+
 ## 2026-12-27
 
 - A «Stuck here?» button sits at the bottom right of the app. Write what happened and send it: you see exactly what goes out first, with anything that looks like a key hidden as \*\*\*.
