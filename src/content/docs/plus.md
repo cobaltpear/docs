@@ -7,7 +7,7 @@ Cobalt Pear is free to use — everything but more than one model from the **Civ
 **Plus** is for when you want more. It is a file you add to the same page, not a different app.
 
 ## What it adds
-**Any number of models from the Civitai tab** — popular Civitai models, pasted Civitai or Hugging Face links, worker repos — added until the month in its name. Plus 2028.03 lets you add them through March 2028. Models from the **RunPod** tab never count.
+**Any number of models from the Civitai tab** — popular Civitai models, pasted Civitai or Hugging Face links, worker repos — added until the month in its name. Plus 2028.03 lets you add them through March 31, 2028, 23:59 UTC. Models from the **RunPod** tab never count.
 After that month, every model you added keeps working. Only adding more stops at the free one, until you renew.
 
 ## What it costs
