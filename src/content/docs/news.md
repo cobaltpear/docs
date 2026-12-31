@@ -4,6 +4,10 @@ description: What changed in Cobalt Pear, newest first.
 ---
 
 <!-- newest first -->
+## 2026-12-31
+
+- The app's HTML follows the standard (checked with html-validate before each release).
+
 ## 2026-12-28
 
 - The «Stuck here?» button is now «Feedback»: tell us about a problem, something annoying or an idea. A LoRA link is added when you leave the box too, and links without https:// or Civitai download links work.
