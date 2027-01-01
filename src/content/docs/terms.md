@@ -3,6 +3,10 @@ title: Terms
 description: What you get when you pay for Cobalt Pear Plus or a Custom worker, and how refunds work.
 ---
 
+Version 2027-01-01 · [fixed copy](2027-01-01/) · This is the only version so far.
+
+Cobalt Pear is a service of Da-eun, Republic of Korea.
+
 These terms cover everything you can pay for at Cobalt Pear: **Plus** and **Custom worker**. Cobalt Pear itself is free.
 
 ## What you get
@@ -30,6 +34,6 @@ When we move a Custom worker repo to you, it is yours to change and keep. We kee
 We test what we deliver and fix what we made wrong within the 14 days. Past that, Cobalt Pear, Plus and the workers come as they are. We are not liable for more than what you paid us.
 
 ## Changes
-If we change these terms, we say so in [News](../news/). The terms at the time you paid apply to that purchase.
+If we change these terms, we say so in [News](../news/). Each purchase keeps one version: for a Custom worker, the version named on your invoice; for Plus, the version current when you bought. A changed version applies from the next purchase on.
 
 Questions: cobaltpear@gmail.com
