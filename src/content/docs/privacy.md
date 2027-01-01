@@ -3,6 +3,9 @@ title: Privacy
 description: What Cobalt Pear keeps about you, and what it does not.
 ---
 
+Version 2027-01-01 · [fixed copy](2027-01-01/) · This is the only version so far.
+Cobalt Pear is a service of Da-eun, Republic of Korea.
+
 ## The app
 Cobalt Pear keeps everything in your browser: your RunPod API key, tokens, endpoint IDs, prompts and pictures. They go from your browser straight to RunPod. We don't receive them.
 The app also reads public lists from Civitai, Hugging Face and GitHub, to show models. Those sites see that request as any visit.
@@ -19,6 +22,9 @@ Posts you make on GitHub Discussions are public and follow GitHub's terms.
 - The order and payment record: kept for 5 years, as Korean tax law requires, then deleted.
 
 We don't sell or share any of this, apart from what the payment service needs to take your payment.
+
+## Changes
+If we change this page, we say so in News. If the change is about what we keep from your purchase, we also write to you.
 
 ## Ask us
 To see or delete what we keep about you, write to cobaltpear@gmail.com.
