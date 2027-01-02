@@ -4,6 +4,10 @@ description: What changed in Cobalt Pear, newest first.
 ---
 
 <!-- newest first -->
+## 2027-01-02
+
+- New version of Terms and Privacy: if you get a refund under the 14-day money back guarantee, a Custom worker stops working and a Plus license ends. This applies to purchases from this version on.
+
 ## 2027-01-01
 
 - Terms and Privacy pages, linked at the bottom of Pricing and About.

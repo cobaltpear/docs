@@ -13,7 +13,7 @@ After that month, every model you added keeps working. Only adding more stops at
 ## What it costs
 **$29**. Renewing from an earlier Plus is **$15**: Gumroad takes $14 off by itself when you buy with the same account or email.
 
-**14-day money back guarantee**: ask within 14 days after you buy for a full refund, no reason needed.
+**14-day money back guarantee**: ask within 14 days after you buy for a full refund, no reason needed. If you get the refund, your license to use Plus ends ([Terms](../terms/)).
 [Get Plus ↗](https://cobaltpear.gumroad.com/l/plus)
 
 ## Add it

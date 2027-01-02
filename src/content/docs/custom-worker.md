@@ -6,7 +6,7 @@ description: We make your own ComfyUI workflow into a RunPod Serverless worker f
 Have a ComfyUI workflow that no worker covers? Send it to us. We make it into a **worker** for your RunPod account and a **pack** for Cobalt Pear.
 
 ## What you get
-- A **private GitHub repo** with the worker, moved to your GitHub account. It is yours.
+- A **private GitHub repo** with the worker, moved to your GitHub account. It is yours to change and keep, unless you get a refund (see below).
 - A **pack**, so Cobalt Pear shows your workflow's settings.
 - **Cobalt Pear Plus**, so you can add the new worker next to the ones you have.
 
@@ -25,6 +25,9 @@ If we see that we will be late, we tell you before then, and you choose: a full 
 ## 14-day money back guarantee
 Ask within 14 days after delivery for a full refund, no reason needed. The day we deliver is day 0, and you can ask until 23:59 UTC on day 14. The delivery email gives the exact date.
 Until then, if something we made does not work, tell us and we fix it.
+
+If you get this refund, **the worker stops working**. Each time it starts, it reads a public list of refunded orders and looks for its own order number, a random one. It sends us nothing. If the list can't be read, the worker runs as usual.
+No refund? After the last day to ask, you can turn this check off: the repo says how.
 
 ## How to ask
 Requests open soon.
