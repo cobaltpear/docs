@@ -23,7 +23,7 @@ We deliver within **7 days** after you pay.
 If we see that we will be late, we tell you before then, and you choose: a full refund, or a new date you agree to.
 
 ## 14-day money back guarantee
-Ask within 14 days after delivery for a full refund, no reason needed. The day we deliver is day 0, and you can ask until 23:59 UTC on day 14. The delivery email gives the exact date.
+Ask within 14 days after delivery for a full refund, no reason needed. The day we deliver is day 0, and you can ask until 23:59 UTC on day 14. The delivery email gives the exact date. If you have had this refund for a Custom worker before, it does not apply again ([Terms](../terms/)).
 Until then, if something we made does not work, tell us and we fix it.
 
 If you get this refund, **the worker stops working**. Each time it starts, it reads a public list of refunded orders and looks for its own order number, a random one. It sends us nothing. If the list can't be read, the worker runs as usual.

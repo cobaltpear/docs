@@ -3,7 +3,7 @@ title: Terms
 description: What you get when you pay for Cobalt Pear Plus or a Custom worker, and how refunds work.
 ---
 
-Version 2027-01-02 · [fixed copy](2027-01-02/) · Earlier: [2027-01-01](2027-01-01/)
+Version 2027-01-02-2 · [fixed copy](2027-01-02-2/) · Earlier: [2027-01-02](2027-01-02/) · [2027-01-01](2027-01-01/)
 
 Cobalt Pear is a service of Da-eun, Republic of Korea.
 
@@ -22,6 +22,8 @@ Plus is sold on Gumroad. A Custom worker is paid by PayPal invoice. Prices are i
 
 ## 14-day money back guarantee
 Ask within 14 days for a full refund, no reason needed. For Plus the 14 days start when you buy; for a Custom worker, when we deliver. That day is day 0, and you can ask until 23:59 UTC on day 14. Write to cobaltpear@gmail.com, or use Gumroad for Plus. We refund the way you paid.
+
+For a Custom worker, the guarantee covers one refund per customer. If you have had a refund under it for a Custom worker, it does not apply to a Custom worker you order later, and we tell you so before you pay. Rights the law gives you stay as they are.
 
 If you get this refund for a Custom worker, the worker stops working. Each time it starts, it checks a public list of refunded orders. Only orders refunded under this guarantee are on that list.
 
